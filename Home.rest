@@ -12,7 +12,7 @@ Pycargo: Excel loading and exporting helper
 
 
 As a data lover, have you ever wondered working with excel data is as similar to creating models in django ? 
-Yes??, No??, confused??, you are at the right spot. **pycargo** is a simple to use helper library for exporting and loading data from excel.
+Yes??, No??, confused??, Don't Worry!! you are at the right spot. **pycargo** is a simple to use helper library for exporting and loading data from excel.
 Its a usual practice in web applications for bulk loading of data. Pycargo abstracts
 all the working and gives you easy to use methods for easy exporting of templates and
 loading data.
