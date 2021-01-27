@@ -53,8 +53,7 @@ Export Template gives you a ready-made excel file with customized header styles.
 
     cs.export_template("customer_template.xlsx", only=["name", "code"])
 
-Loading data saves your memory by giving you RowIterator Object of each row. Lazy Loading ? Yes, you are guessing it right. 
-No Data will be saved on the disc until its processed/accessed.
+Loading data saves your memory by giving you RowIterator Object of each row.
 
 >>> for row in cs.rows():
         print(row)
